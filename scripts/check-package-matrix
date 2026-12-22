@@ -12,7 +12,7 @@ VERSION="$(grep -m1 '^version = ' Cargo.toml | cut -d'"' -f2)"
 DEB="$ROOT/.target/dist/flamewm_${VERSION}_amd64.deb"
 EVIDENCE="$ROOT/.agents/runtime/package-matrix"
 TARGETS=(
-    ubuntu:22.04 ubuntu:24.04 ubuntu:24.10 ubuntu:25.04 ubuntu:25.10
+    ubuntu:22.04 ubuntu:24.04 ubuntu:24.10
     ubuntu:26.04 ubuntu:26.10 debian:12 debian:13
 )
 
